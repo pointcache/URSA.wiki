@@ -39,3 +39,5 @@ First create a level structure in scene using [[URSAMenu]]`Levels/Create Level S
 
 Press [[URSAMenu]] `Levels/Organize Level` when you drop prefabs in your scene that were parsed by Prefab Parser.
 ![](http://i.imgur.com/Fm6ezEK.png)
+
+![](https://cdn.discordapp.com/attachments/179895146513432577/269907863411884032/blueprint.gif)
