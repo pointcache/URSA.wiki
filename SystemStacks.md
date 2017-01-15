@@ -2,6 +2,8 @@
 
 URSA uses two types of system stacks a [[Local Systems]] and [[Global Systems]]
 
+![](http://i.imgur.com/zyZR588.png)
+
 ##GlobalSystems
 * Is a singleton - only first ever found is registered, other leftover instances in scenes are destroyed (for convenience) 
 * Consists of core systems
