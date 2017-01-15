@@ -41,11 +41,12 @@ While being very powerful ECS URSA doesn't force you to use it's components excl
 inside entities for graphics and other purposes that don't involve "abstraction" of the entity, that is - 
 don't take on themselves responsibility to drive gameplay.
 
-[[System]]s are standard MonoBehaviors, as with many things in URSA, is how you use them, not how they are
+[[System]]s are standard MonoBehaviors, as with many things in URSA, it is how you use them, not how they are
 forced upon you. Systems never communicate with other systems. Each system is interested in some components.
 Systems work in Update(), every frame iterating over components they get from Pool<SomeComponent> .
 If a system requires certain data to work it always get's it through the [[Pool]], be it [[Config]],
 or any other component, `Pool<GraphicsConfig>.First` .
+
 
 
 In URSA, class [[Entity]] act's as an identifier for all of its children GO's, abstracting un
