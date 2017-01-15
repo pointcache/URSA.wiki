@@ -1,5 +1,16 @@
-#Usage
 
+
+
+##Prefab Parser
+PrefabTools are integrated solution to automate asset organization and import.
+It is a simple set of scripts that:
+
+* Uses [[PrefabType]] script to identify assets in scene
+* Uses folder structure specified in [[PrefabToolsSettings]] to assign PrefabType script. (automated)
+* Uses asset Type to organize entities in the scene, moving them in corresponding GameObjects
+* Creates LevelStructure from code.
+
+#Usage
 To make use of [[PrefabParser]] you must first setup the settings.
 ![](http://i.imgur.com/q7OBmym.png)
 
@@ -10,23 +21,14 @@ How this works:
 3. Use [[URSAMenu]] `Prefabs/Parse Prefabs`, it will automatically assign correct
 [[PrefabType]] based on the folder the prefab is in, and change prefab as described below:
 
+Folder paths are relative to Resources folder
+
 * If the prefab is in `Static` folder, it will be marked as static, and by default as `NonWalkable`.
 * If object is not in `Static` folder it will be *unflagged* as static.
 * If object has [[NavmeshArea]] script, it will override default walkable settings.
 * If object has [[NavmeshIgnore]] script the object will not be marked as NavmeshStatic
 
-
 So use these scripts manually to quickly setup your objects.
 
 
-Folder paths are relative to Resources folder
 
-Asset Tools are integrated solution to automate asset organization and import.
-It is a simple set of scripts that:
-
-
-
-* Uses [[PrefabType]] script to identify assets in scene
-* Uses folder structure specified in [[PrefabToolsSettings]] to assign PrefabType script. (automated)
-* Uses asset Type to organize entities in the scene, moving them in corresponding GameObjects
-* Creates LevelStructure from code.
