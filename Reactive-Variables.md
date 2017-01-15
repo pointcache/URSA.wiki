@@ -10,3 +10,34 @@ This functionality however (due to how Unity handles generic types and inspector
 If you need to create a reactive variable of custom type, read [[Creating custom rVars]] .
 
 These are implemented after [UniRx](https://github.com/neuecc/UniRx) Reactive Properties.
+
+#Usage
+
+```csharp
+
+//create new rVar<bool> 
+public r_bool IsRunning = new r_bool();
+
+... in some system
+
+void OnEnable() {
+   Pool<Player>.First.IsRunning.OnChanged += OnPlayerRunning;
+}
+
+void OnPlayerRunning(bool val) {
+if(val)
+   PlaySound("Running");
+}
+
+... somewhere else
+
+void OrderedUpdate() {
+   var playerCfg = Pool<PlayerConfig>.First;
+   var player = Pool<Player>.First;
+   var input = Pool<Input>.First;
+
+   player.IsRunning.Value = player.Speed > playerCfg.MinRunSpeed && input.PlayerRun;
+
+}
+
+```
