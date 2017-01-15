@@ -23,9 +23,11 @@ While in some scenarios that is a desirable effect (selling encapsulated asset),
 can be avoided by using ECS approach.
 
 In URSA we solve those problems with 3 concepts.
+
 1. [[Component]]
 2. [[Entity]]
 3. [[System]]
+
 Component in URSA, is what you would think of as an ECS component. It is implemented on top of MonoBehavior,
 and self registers in [[ComponentPool]], allowing systems to easily iterate over them.
 
