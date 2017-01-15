@@ -2,7 +2,7 @@
 
 * [[ECS framework]]
 * [[SystemStacks]]
-* [[AssetImporters]]
+* [[PrefabImporters]]
 * [[AssetTools]]
 * [[Blueprints]]
 * [[Configs]]
