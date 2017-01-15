@@ -1,0 +1,1 @@
+Simply a version of [[Component]] that registers itself in [[ConfigSystem]]
