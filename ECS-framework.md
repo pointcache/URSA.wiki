@@ -18,7 +18,8 @@ There are several interpretations of this paradigm and this is what URSA thinks 
 Layman explanation in context of Unity:
 
 Unity looks like an ECS, because it has "Entities"(gameObjects) and "Components"(MonoBehaviors), 
-however the way they did it, is far from pure ECS approach. First of all to have a pure Entity, 
+however the way they did it, is far from pure ECS approach, it is rather a "Component based system".
+First of all to have a pure Entity, 
 all the components must belong to it, in Unity that is not the case. Unity tends to use a vast
 amount of GameObjects to represent an entity, if its a player rig, there are a lot of bones that
 each is a separate entity. This leaves the burden to identify the "root" entity on the developer,
