@@ -30,6 +30,16 @@ In URSA we solve those problems with 3 concepts.
 
 Component in URSA, is what you would think of as an ECS component. It is implemented on top of MonoBehavior,
 and self registers in [[ComponentPool]], allowing systems to easily iterate over them.
+Components, with exception of [[Config]] type, require an [[Entity]] somewhere on top, as their parent.
+Entity allows you to access components, no matter where in hierarchy they are located, which effectively
+abstracts us from knowing the details of GameObject composition of any entity.
+Components that belong to entity can easily access their entity and allow systems to access other entity
+components, just like you can access MonoBehaviors on a GameObject.
+All of that without having to know how the hierarchy is done.
+
+While being very powerful ECS URSA doesn't force you to use it's components exclusively, MonoBehaviors can be used 
+inside entities for graphics and other purposes that don't involve "abstraction" of the entity, that is - 
+don't take on themselves responsibility to drive gameplay.
 
 
 
