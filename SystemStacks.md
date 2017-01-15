@@ -16,3 +16,13 @@ URSA uses two types of system stacks a [[Local Systems]] and [[Global Systems]]
 
 * Exists in each scene as a separate instance (different game rules, gameplay systems etc)
 * Holds actual gameplay logic 
+
+
+#Usage
+
+To create systems use [[URSAMenu]] `Add Systems`.
+If you didn't assign custom default systems, it will use default URSA templates.
+You can change defaults in [[URSASettings]]
+
+![](http://i.imgur.com/9kjigoL.png)
+
