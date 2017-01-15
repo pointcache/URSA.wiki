@@ -1,7 +1,4 @@
-
-
-
-##Prefab Parser
+#Prefab Parser
 PrefabTools are integrated solution to automate asset organization and import.
 It is a simple set of scripts that:
 
@@ -10,10 +7,7 @@ It is a simple set of scripts that:
 * Uses asset Type to organize entities in the scene, moving them in corresponding GameObjects
 * Creates LevelStructure from code.
 
-##LevelStructure
-
-
-#Usage
+##Usage
 To make use of [[PrefabParser]] you must first setup the settings.
 ![](http://i.imgur.com/q7OBmym.png)
 
@@ -28,10 +22,12 @@ Folder paths are relative to Resources folder
 
 * If the prefab is in `Static` folder, it will be marked as static, and by default as `NonWalkable`.
 * If object is not in `Static` folder it will be *unflagged* as static.
-* If object has [[NavmeshArea]] script, it will override default walkable settings.
-* If object has [[NavmeshIgnore]] script the object will not be marked as NavmeshStatic
+* If object has [[NavMeshArea]] , it will override default walkable settings, this script can be added to individual children
+* If object has [[NavmeshIgnore]] script the object will not be marked as NavmeshStatic, this script can be added to individual children
 
 So use these scripts manually to quickly setup your objects.
 
+#LevelStructure
 
-
+It is a set of scripts to streamline standard level organization.
+It makes use of [[PrefabType]]
