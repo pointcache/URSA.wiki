@@ -4,7 +4,7 @@ To start creating your own [[Reactive Variables]] take a look at
 
 1. Move it somewhere outside of URSA folder.
 2. Open `CustomRVars` file.
-3. Duplicate this block and uncomment it
+3. Duplicate this block , uncomment it , and fill in your own type
 
 ```csharp
 
