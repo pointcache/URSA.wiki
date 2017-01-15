@@ -1,4 +1,4 @@
-To start creating your own rVars take a look at 
+To start creating your own [[Reactive Variables]] take a look at 
 
 ![](http://i.imgur.com/LoXaNK3.png)
 
