@@ -1,3 +1,5 @@
+Self registers in [[ComponentPool]] 
+
 ```csharp
 
 public class ComponentBase : MonoBehaviour
