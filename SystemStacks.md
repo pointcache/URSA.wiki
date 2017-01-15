@@ -1,7 +1,7 @@
 #Intro
 
 URSA uses two types of system stacks a [[Local Systems]] and [[Global Systems]]
-
+*please read articles on systems for expanded info*
 ![](http://i.imgur.com/zyZR588.png)
 
 ##GlobalSystems
