@@ -1,4 +1,4 @@
-This class sends ordered alternative "magic methods", ensuring that the execution order goes 
+This class sends ordered alternative [[Magic methods]], ensuring that the execution order goes 
 from top to bottom, for all its children. This is used on Systems stack.
 
 ```csharp
