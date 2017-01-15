@@ -14,3 +14,21 @@ amount of GameObjects to represent an entity, if its a player rig, there are a l
 each is a separate entity. This leaves the burden to identify the "root" entity on the developer,
 forcing him to create special root accessor scripts/controllers that gather references and make
 sense out of underlying hierarchy.
+
+Thus in Unity there is no native clean way to abstract an arbitrary bunch of GameObjects into an "Entity".
+Next problem is the mixing of logic(system) and data(component). Unity explicitly teaches developers
+to encapsulate their code into scripts, however due to locality of those scripts they often end up being
+very tightly coupled, creating complex dependencies that are hard to maintain.
+While in some scenarios that is a desirable effect (selling encapsulated asset), in most it is not, and
+can be avoided by using ECS approach.
+
+In URSA we solve those problems with 3 concepts.
+1. [[Component]]
+2. [[Entity]]
+3. [[System]]
+Component in URSA, is what you would think of as an ECS component. It is implemented on top of MonoBehavior,
+and self registers in [[ComponentPool]], allowing systems to easily iterate over them.
+
+
+
+In URSA, class [[Entity]] act's as an identifier for all of its children GO's, abstracting un
