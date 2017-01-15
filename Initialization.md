@@ -27,8 +27,11 @@ When we start the game and GlobalSystems start working this is what happens:
 ```
 
 `OnGlobalLoadConfigs` is where we deserialize configuration files from disk.
+
 `OnApplicationConfiguration` - use those configs to setup our app, resolution, input etc.
+
 `OnInitialLoadPersistentData` - load whatever you need from disk here
+
 `OnGlobalSystemsEnabled` - activate the rest of global systems that rely on configs
 
 
