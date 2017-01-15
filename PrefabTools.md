@@ -30,4 +30,12 @@ So use these scripts manually to quickly setup your objects.
 #LevelStructure
 
 It is a set of scripts to streamline standard level organization.
-It makes use of [[PrefabType]]
+It makes use of [[PrefabType]] to determine where to parent objects in scene.
+It makes use of code created level structure.
+
+##Usage
+First create a level structure in scene using [[URSAMenu]]`Levels/Create Level Structure`
+![](http://i.imgur.com/V88sEcB.png)
+
+Press [[URSAMenu]] `Levels/Organize Level` when you drop prefabs in your scene that were parsed by Prefab Parser.
+![](http://i.imgur.com/Fm6ezEK.png)
