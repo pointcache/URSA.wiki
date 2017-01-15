@@ -2,6 +2,7 @@ Governs startup sequences.
 These are public events that you can hook up to customize your initialization.
 
 * OnManualSceneSwitch 
+
 Used when we are switching scenes/maps and we need to get notified when this happens, its different from 
 OnSceneLoaded in that onscene fires every time you hit play, while this fires only when you manually force scene
 switch, right before it happens, so core systems have a chance to clean up in preparation for new scene
