@@ -18,7 +18,7 @@ These are implemented after [UniRx](https://github.com/neuecc/UniRx) Reactive Pr
 //create new rVar<bool> 
 public r_bool IsRunning = new r_bool();
 
-... in some system
+//... in some system
 
 void OnEnable() {
    Pool<Player>.First.IsRunning.OnChanged += OnPlayerRunning;
@@ -29,7 +29,7 @@ if(val)
    PlaySound("Running");
 }
 
-... somewhere else
+//... somewhere else
 
 void OrderedUpdate() {
    var playerCfg = Pool<PlayerConfig>.First;
