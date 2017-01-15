@@ -10,6 +10,9 @@ It is a simple set of scripts that:
 * Uses asset Type to organize entities in the scene, moving them in corresponding GameObjects
 * Creates LevelStructure from code.
 
+##LevelStructure
+
+
 #Usage
 To make use of [[PrefabParser]] you must first setup the settings.
 ![](http://i.imgur.com/q7OBmym.png)
