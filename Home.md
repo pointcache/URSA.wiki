@@ -2,6 +2,7 @@
 
 * [[ECS framework]]
 * [[SystemStacks]]
+* [[Initialization]]
 * [[PrefabTools]]
 * [[AssetTools]]
 * [[Blueprints]]
