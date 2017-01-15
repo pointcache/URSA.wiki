@@ -1,5 +1,4 @@
 * [[Entity]]
-* [[EntityManager]]
 * [[Component]]
 * [[ComponentBase]]
 * [[SerializedData]]
