@@ -1,7 +1,23 @@
 #Usage
 
-To make use of [[PrefabParser]] you must first setup the settings object.
+To make use of [[PrefabParser]] you must first setup the settings.
 ![](http://i.imgur.com/q7OBmym.png)
+
+How this works:
+
+1. Create a folder structure with names from the settings in your Resource folder.
+2. Place Prefabs in corresponding folders that has to be processed by parser.
+3. Use [[URSAMenu]] `Prefabs/Parse Prefabs`, it will automatically assign correct
+[[PrefabType]] based on the folder the prefab is in, and change prefab as described below:
+
+* If the prefab is in `Static` folder, it will be marked as static, and by default as `NonWalkable`.
+* If object is not in `Static` folder it will be *unflagged* as static.
+* If object has [[NavmeshArea]] script, it will override default walkable settings.
+* If object has [[NavmeshIgnore]] script the object will not be marked as NavmeshStatic
+
+
+So use these scripts manually to quickly setup your objects.
+
 
 Folder paths are relative to Resources folder
 
