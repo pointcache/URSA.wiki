@@ -1,4 +1,5 @@
-Add this attributo to [[Config]] variable
+Add this attribute to [[Config]] variable
+Dots act as a group split, for autocompletion.
 
 ```csharp
 
