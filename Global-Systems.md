@@ -13,4 +13,9 @@ Hierarchy: (* - gameobject, -> contains script)
       * Configs - simply holds [[Configs]]
       * PersistentData -> [[PersistentDataSystem]] , holds data as children and is a system itself
       * Systems - this object is disabled, and is enabled by [[InitializerSystem]] after all data is loaded.
-         * 
+         * [[SaveSystem]]
+         * [[Database]]
+         * [[ConfigSystem]]
+         * [[ConfiguratorSystem]]
+         * [[Ursa Console]]
+         * [[Debug System]]
