@@ -1,6 +1,6 @@
 
 
-Reactive variable is called `rVar` in ursa, and all reactive types start with `r_`
+Reactive variable is called `rVar` in URSA, and all reactive types start with `r_`
 like `r_float`, `r_Vector3` etc.
 A wrapper around any type that will:
 
