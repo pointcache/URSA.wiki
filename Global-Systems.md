@@ -2,7 +2,7 @@ Global systems is a structured initialization set of data and systems that will 
 
 ![](http://i.imgur.com/XytfOGL.png)
 
-Naming of certain objects is important, be careful.
+Naming of certain objects is important for [[InitializerSystem]], be careful.
 
 Hierarchy: (* - gameobject, -> contains script)
 * GlobalSystems
