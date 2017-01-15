@@ -27,15 +27,12 @@ public class TimeSystem : MonoBehaviour
             prevhour = time.Hour;
         }
         currentHour = (int)time.TimeOfDay.Remap(0f, 1f, 0f, 24f);
-        //time.DoubleTimeOfDay += time.DoubleDelta;
         time.Delta = (float)time.DoubleDelta;
-        //dayDelta += time.DoubleDelta;
 
         if (time.TotalTimePassed - prevDayTotal > 1.0)
         {
             time.DoubleTimeOfDay = 0.0 + time.DoubleDelta;
             time.TimeOfDay.Value = (float)time.DoubleTimeOfDay;
-            //dayDelta = 0.0;
             prevDayTotal = time.TotalTimePassed;
         }
         prevTotaltime = time.TotalTimePassed;
