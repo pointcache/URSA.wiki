@@ -1,4 +1,7 @@
 URSA is built around Global and Local controlled initialization sequences.
+Initialization sequence is the backbone of URSA, it is very important.
+[[InitializerSystem]] provides public events to which you can hook up to customize 
+initialization.
 
 Sequences are implemented in [[InitializerSystem]]
 that resides on [[Global Systems]] stack.
