@@ -60,3 +60,5 @@ or any other component, `Pool<GraphicsConfig>.First` .
 
 
 In URSA, class [[Entity]] act's as an identifier for all of its children GO's, abstracting un
+
+Additional read https://github.com/pointcache/JECSu
