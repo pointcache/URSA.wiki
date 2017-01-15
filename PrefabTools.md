@@ -9,6 +9,7 @@ It is a simple set of scripts that:
 
 ##Usage
 To make use of [[PrefabParser]] you must first setup the settings.
+
 ![](http://i.imgur.com/q7OBmym.png)
 
 How this works:
@@ -35,9 +36,11 @@ It makes use of code created level structure.
 
 ##Usage
 First create a level structure in scene using [[URSAMenu]]`Levels/Create Level Structure`
+
 ![](http://i.imgur.com/V88sEcB.png)
 
 Press [[URSAMenu]] `Levels/Organize Level` when you drop prefabs in your scene that were parsed by Prefab Parser.
+
 ![](http://i.imgur.com/Fm6ezEK.png)
 
 ![](https://cdn.discordapp.com/attachments/196365581174177793/270205342023942144/prefabtool.gif)
