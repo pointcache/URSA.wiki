@@ -5,9 +5,7 @@ This also allows you to add any additional info you need.
 
 (this system is currently partially migrated)
 
-This functionality is implemented through
-
-[[SceneData]] scriptableObject
+This functionality is implemented through [[SceneData]] scriptableObject
 and [[SceneDataCollector]] scriptable object.
 
 SceneData is a POD that can be modified to hold whatever data you need.
