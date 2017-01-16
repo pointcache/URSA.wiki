@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/ZZcUxO2.png)
 
-Persistent data is a set of entities that live on the [[GlobalSystems]] stack and persist throughout
+Persistent data is a set of entities that live on the [[Global Systems]] stack and persist throughout
 life cycle. It is essentially just a root object for any entities you add to it.
 You can save and load persistent data separately from scene data and configs.
 Having separate persistent data files will act as "profiles" where you can store player progress.
