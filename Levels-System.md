@@ -22,7 +22,8 @@ retrieve linked scene data by scene name or other means.
 ![](http://i.imgur.com/4BLfe4Q.png)
 
 This will create default scene data object.
-You can customize it:
+
+##Customize SceneData creation:
 
 * Add your own custom fields to [[SceneData]]
 * Create a static editor class that will hold your callback, in it's constructor register the callback 
@@ -43,3 +44,14 @@ public static class MySceneDataCreator  {
 }
 
 ```
+
+#Customize SceneData collection
+
+When you use [[URSAMenu]]> `Levels/CollectSceneData`
+Levels system will scan assets for all SceneData files, assign unique ids used to perform searches,
+will collect additional context and just before saving it will raise event
+
+`OnSceneDataCollected ( SceneData )`
+
+This gives you the [[SceneData]] linked to currently opened scene, in which you can collect any data from 
+opened scene and store it for runtime use.
