@@ -11,7 +11,7 @@ is reduced, thus URSA encourages you not to create complex hierarchical logic, b
 for scene organizational purposes, and "container" logic, like inventories, modular objects etc.
 
 All serialization (with exception of [[Configs]]) happens in [[SaveSystem]].
-It is responsible for saving scene state, [[PersistentData]] state and [[Bluerpints]]
+It is responsible for saving scene state, [[PersistentData]] state and [[Blueprints]]
 
 Components mix prefab data (variables that are directly in the body of the component, outside of data class)
 and [[SerializedData]]. Prefab data will always come from the prefab, ensuring that updates to the game will
