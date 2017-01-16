@@ -35,7 +35,7 @@ need anything prefab specific.
 
 ![](http://i.imgur.com/DKd9l5L.png)
 
-Player inventory has a blueprint loader that on startup will unbox the initial player loadout, and self destruct.
+Player inventory has a [[Blueprint]] loader that on startup will unbox the initial player loadout, and self destruct.
 
 ![](https://cdn.discordapp.com/attachments/266486375082098688/270556285882073088/inventory.gif)
 
