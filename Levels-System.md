@@ -38,10 +38,7 @@ public static class MySceneDataCreator  {
     }
 
     static void CustomSceneDataCreator(SceneAsset scene, SceneData data) {
-
-        //Collecting entry points from the scene
-        data.entryPoints = GameObject.FindObjectsOfType<EntryPoint>().Select(x => x.name).ToArray();
-
+        data.creationDate = DateTime.Now;
     }
 }
 
