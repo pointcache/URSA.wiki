@@ -23,6 +23,13 @@ When saving we use this data structure:
 When serializing we collect all objects of interest and create a specialized data storage middleman for each type.
 We store them remembering id's of their parents. We store [[SerializedData]] from components as well.
 
+On deserialization Entities are created from the database by their database_ID, and assigned their saved 
+instance_ID. Components don't have instance id, they use their parent Entity id in conjunction with their 
+unique id.
+So from the point of view of a component his id is Entity.Instance_ID + Component.ID
+So when deserializing the parenting mechanism and ref linker will first locate parent entity,
+and through it the target component.
+
 SaveObject describes the whole bunch of target entities we want to save
 
 ```csharp
@@ -65,5 +72,20 @@ public class EntityObject
 
 ```
 
-Since [[Entity]] is nothing but a locator, or a root object all we need to know about it is:
+ComponentObject
+
+```csharp
+
+[Serializable]
+public class ComponentObject 
+{
+    public string component_ID;
+
+    public SerializedData data;
+}
+
+```
+
+[[SerializedData]] is directly injected into middleman, it's serialization is fully (with exception of [[CompRef]])
+handled by [[FullSerializer]]
 
