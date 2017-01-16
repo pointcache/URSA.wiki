@@ -13,6 +13,11 @@ for scene organizational purposes, and "container" logic, like inventories, modu
 All serialization (with exception of [[Configs]]) happens in [[SaveSystem]].
 It is responsible for saving scene state, [[PersistentData]] state and [[Bluerpints]]
 
+Components mix prefab data (variables that are directly in the body of the component, outside of data class)
+and [[SerializedData]]. Prefab data will always come from the prefab, ensuring that updates to the game will
+propagate to save files. [[SerializedData]] ensures that those updates wont overwrite vital object state,
+like weapon durability, etc.                  
+
 When saving we use this data structure:
 
  * SaveObject
