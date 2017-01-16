@@ -1,5 +1,5 @@
 This holds info about the database for runtime use and querying.
-It is saved on disk into a file, and loaded on start of the game by Database.
+It is saved on disk into a file, and loaded on start of the game by Database. Example :
 
 ```json
 
