@@ -6,6 +6,7 @@
 * [[PrefabTools]]
 * [[AssetTools]]
 * [[Reactive Variables]]
+   * [[CompRef]]
 * [[Configs]]
 * [[Console]]
 * [[Debug]]
