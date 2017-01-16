@@ -25,11 +25,12 @@ This will create default scene data object.
 You can customize it:
 
 * Add your own custom fields to [[SceneData]]
-* Create a static editor class that will hold your callback, it it's constructor register the callback 
+* Create a static editor class that will hold your callback, in it's constructor register the callback 
 in LevelsSystemEditor.OnSceneDataCreated
 
 ```csharp
 
+[InitializeOnLoad]
 public static class MySceneDataCreator  {
 
     static MySceneDataCreator() {
