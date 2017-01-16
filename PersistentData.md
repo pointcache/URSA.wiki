@@ -22,3 +22,20 @@ When completed, event
 `PersistentDataSystem.OnPersistentDataLoaded` 
 
 will be called.
+
+
+Best practices would be to create specialized data holding entities.
+Example:
+
+![](http://i.imgur.com/1HghfBl.png)
+
+Here you can see a special entity holding player status data, it will be fully serialized.
+Since entity task is to hold user data, all it has is put into [[SerializedData]], because we don't
+need anything prefab specific.
+
+![](http://i.imgur.com/DKd9l5L.png)
+
+Player inventory has a blueprint loader that on startup will unbox the initial player loadout, and self destruct.
+
+![](https://cdn.discordapp.com/attachments/266486375082098688/270556285882073088/inventory.gif)
+
