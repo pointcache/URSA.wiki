@@ -23,6 +23,25 @@ When saving we use this data structure:
 When serializing we collect all objects of interest and create a specialized data storage middleman for each type.
 We store them remembering id's of their parents. We store [[SerializedData]] from components as well.
 
+SaveObject describes the whole bunch of target entities we want to save
+
+```csharp
+
+[Serializable]
+public class SaveObject
+{
+    public bool isBlueprint;
+    public List<EntityObject> entities = new List<EntityObject>();
+    public List<CompRef> comprefs = new List<CompRef>();
+    /// <summary>
+    /// entity id, (component persistent ID, component)
+    /// </summary>
+    public Dictionary<string, Dictionary<string, ComponentObject>> components = new Dictionary<string, Dictionary<string, ComponentObject>>();
+}
+
+```
+
+
 EntityObject describes the root entity:
 
 ```csharp
