@@ -10,6 +10,7 @@
 * [[Reactive Variables]]
    * [[CompRef]]
 * [[Configs]]
+* [[Configurator System]]
 * [[Console]]
 * [[Debug]]
 * [[Database]]
