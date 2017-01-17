@@ -6,7 +6,7 @@ This is an example of a system:
 
 ```csharp
 
-public class TimeSystem : MonoBehaviour
+public class TimeSystem : SystemBase
 {
     public double dayDelta, prevDayTotal;
     public double prevTotaltime;
