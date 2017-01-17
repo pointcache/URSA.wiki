@@ -1,3 +1,7 @@
+A component in ECS is a data unit that belongs to some entity.
+Components should not contain logic apart from properties/converters.
+The task to use Components lies on [[System]].
+
 Component in URSA is a class that is inherited from ComponentBase and uses this template:
 
 * [[ComponentBase]]
