@@ -1,0 +1,1 @@
+These are simple script templates for Unity Editor, so that you can easily create new [[Component]], [[System]] or plain class. The files are at the root of the repository, read the readme in their folder.
