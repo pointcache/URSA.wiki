@@ -21,7 +21,7 @@
 * [[Blueprints]]
 * [[Levels System]]
 * [[Additional Tools]]
-
+* [[Editor Templates]]
 
 Youtube playlist with video tutorials 
 https://www.youtube.com/watch?v=B9rSyllapso&list=PLwx0YlLLU7WRy95_9eopVutO25SaAYO-A
