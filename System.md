@@ -1,5 +1,6 @@
 
 System is a simple MonoBehavior that most likely will use URSA's magic methods in conjunction with [[SystemsExecutor]].
+To get nice looking label you can inherit from [[SystemBase]].
 
 This is an example of a system:
 
