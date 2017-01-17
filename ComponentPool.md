@@ -1,6 +1,6 @@
 ComponentPool is a pretty complex class implementing generic static Pool<T>
 
-Once a component is spawned into the scene it registers itself in the pool, which is automatically created for new types of components.
+Once a [[Component]] is spawned into the scene it registers itself in the pool, which is automatically created for new types of components.
 
 You can access first component in the pool, use this for "singleton" components:
 
