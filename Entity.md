@@ -1,7 +1,7 @@
 Entity is:
 
 * Access point to it's components
-* Serialization unit
+* Will be serialized (position, rotation, parenting)
 * Abstraction allowing you to view things from the point of what they represent, without knowing their details.
 
 Entity self registers in [[EntityManager]] which gives it a UID.
