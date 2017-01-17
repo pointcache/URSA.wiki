@@ -12,6 +12,7 @@
 * [[Configs]]
 * [[Configurator System]]
 * [[Console]]
+* [[Collision Hub]]
 * [[Debug]]
 * [[Database]]
 * [[Serialization]]
