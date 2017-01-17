@@ -1,4 +1,4 @@
-![](http://i.imgur.com/WNNeEoa.png)
+![https://github.com/pointcache/URSA/wiki/Home/](http://i.imgur.com/WNNeEoa.png)
 
 `Component` in URSA is refering to ECS [[Component]] , not Unity Component, Unity components are called `Monos, MonoBehaviors or Script`
 
