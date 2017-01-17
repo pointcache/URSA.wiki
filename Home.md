@@ -1,6 +1,6 @@
 # URSA ECS framework
 
-`Component` in URSA is refering to ECS component, not Unity Component, Unity components are called `Monos, MonoBehaviors or Script`
+`Component` in URSA is refering to ECS [[Component]] , not Unity Component, Unity components are called `Monos, MonoBehaviors or Script`
 
 * [[ECS framework]]
 * [[SystemStacks]]
