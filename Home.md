@@ -22,6 +22,7 @@
 * [[Levels System]]
 * [[Additional Tools]]
 * [[Editor Templates]]
+* [[Notes]]
 
 Youtube playlist with video tutorials 
 https://www.youtube.com/watch?v=B9rSyllapso&list=PLwx0YlLLU7WRy95_9eopVutO25SaAYO-A
