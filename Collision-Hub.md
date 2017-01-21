@@ -1,7 +1,7 @@
 Since in URSA we don't store logic in components, but we require to extract collisions from object,
 we use a relay method implemented as static CollisionHub<T> class.
 
-The idea is that components raise events that are systems subscribe to, thus decoupling them.
+The idea is that components raise events that systems subscribe to, thus decoupling them.
 Only components can raise events for CollisionHub, as it requires a sender of a [[ComponentBase]] type,
 but it case of a complex collision rig, you can always use normal monobehaviors to relay those events to one
 top [[Component]] that in turn will send them to CollisionHub.
